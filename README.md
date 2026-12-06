@@ -1,6 +1,6 @@
 # KatTopBar
 
-An improved version of RO2016 TopBar like TopBarPlus on Roblox, featuring the ability to create custom icons, text elements, Leaderstats columns and more.
+An improved version of RO2016/RobloxStudio 2016 TopBar like TopBarPlus on Roblox, featuring the ability to create custom icons, text elements, Leaderstats columns and more.
 
 ## Preview
 
@@ -574,7 +574,7 @@ end)
 
 KatTopBar is designed for client side use through a `LocalScript`.
 
-Mouse input is handled through `UserInputService` and cursor based hit detection rather than gui button click events because of the RO2016 TopBar
+Mouse input is handled through `UserInputService` and cursor based hit detection rather than gui button click events because of the RO2016/RobloxStudio 2016 TopBar
 
 The module requires a client environment and does not work correctly in clients that lack a TopBar
 
